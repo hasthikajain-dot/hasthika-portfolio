@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf7f2;
+    color: #40362f;
+    line-height: 1.8;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 7%;
+    background: #faf7f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #e5dace;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: bold;
+    color: #785b48;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #40362f;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #a47756;
+}
+
+#theme {
+    background: #785b48;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 10%;
+    gap: 50px;
+    background: #f3eae0;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.intro {
+    letter-spacing: 4px;
+    color: #96745e;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 76px);
+    line-height: 1.2;
+    color: #785b48;
+    margin: 18px 0;
+}
+
+.hero h2 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.profile {
+    width: 320px;
+    max-width: 100%;
+    border-radius: 160px 160px 20px 20px;
+    border: 8px solid white;
+    box-shadow: 0 15px 40px #8b735533;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 1px solid #785b48;
+    background: #785b48;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn.outline {
+    background: transparent;
+    color: #785b48;
+}
+
+.btn:hover {
+    background: #523c2e;
+    color: white;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 10%;
+    scroll-margin-top: 120px;
+}
+
+.heading {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #785b48;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e8dfd5;
+    box-shadow: 0 5px 20px #00000008;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px #00000012;
+}
+
+.card h3 {
+    color: #785b48;
+    margin-bottom: 12px;
+}
+
+.tech {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #96745e;
+}
+
+#skills, #education, #contact {
+    background: #f3eae0;
+}
+
+.skills, .skill-list, .tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills span, .skill-list span, .tags span {
+    background: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid #e0d0c0;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #40362f;
+    color: #faf7f2;
+    text-align: center;
+    padding: 22px;
+}
+
+body.dark {
+    background: #211d1a;
+    color: #f3eae0;
+}
+
+body.dark header,
+body.dark .hero,
+body.dark .card,
+body.dark #education,
+body.dark #skills,
+body.dark #contact {
+    background: #322a25;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark nav a,
+body.dark .logo,
+body.dark .btn.outline {
+    color: #ead7c3;
+}
+
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .profile {
+        width: 230px;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .heading {
+        font-size: 30px;
+    }
+}
